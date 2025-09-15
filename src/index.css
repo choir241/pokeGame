@@ -1,0 +1,16 @@
+.gameSpace {
+  padding: 1rem;
+  background: rgb(225, 225, 247);
+  text-align: center;
+}
+
+.gameBoard {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  gap: 2rem;
+}
+
+.gamePiece1 {
+  border-radius: 10px;
+}
