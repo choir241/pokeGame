@@ -7,6 +7,7 @@ export type TDiceValue = 1 | 2 | 3 | 4 | 5 | 6;
 export default function App() {
   const [dice1Value, setDice1Value] = useState<TDiceValue>(1);
   const [dice2Value, setDice2Value] = useState<TDiceValue>(1);
+  const [gamePiecePosition, setGamePiecePosition] = useState(0);
 
   return (
     <>
@@ -15,16 +16,17 @@ export default function App() {
         dice2Value={dice2Value}
         setDice1Value={setDice1Value}
         setDice2Value={setDice2Value}
+        gamePiecePosition={gamePiecePosition}
+        setGamePiecePosition = {setGamePiecePosition}
       />
       <section className="gameBoard">
-        {gameBoard.map((gameSpacesList) => {
-          return gameSpacesList.map((gameSpace) => {
+        {gameBoard.map((gameSpace, position) => {
             return (
               <div className="gameSpace" key={gameSpace}>
+                {position === gamePiecePosition ? <div className="gamePiece"></div> : ""}
                 {gameSpace}
               </div>
             );
-          });
         })}
       </section>
     </>

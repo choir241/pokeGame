@@ -11,14 +11,17 @@ export default function Dice({
   setDice1Value,
   setDice2Value,
   dice1Value,
-  dice2Value
+  dice2Value,
+  gamePiecePosition,
+  setGamePiecePosition,
 }: {
   setDice1Value: (e: TDiceValue) => void;
   setDice2Value: (e: TDiceValue) => void;
-  dice1Value: number,
-  dice2Value: number
+  dice1Value: TDiceValue;
+  dice2Value: TDiceValue;
+  gamePiecePosition: number;
+  setGamePiecePosition: (e: number) => void;
 }) {
-
   const diceSides = {
     1: Dice1,
     2: Dice2,
@@ -31,6 +34,8 @@ export default function Dice({
   return (
     <>
       <RollDiceButton
+        gamePiecePosition={gamePiecePosition}
+        setGamePiecePosition={setGamePiecePosition}
         setDice1Value={setDice1Value}
         setDice2Value={setDice2Value}
       />
