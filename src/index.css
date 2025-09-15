@@ -11,6 +11,11 @@
   gap: 2rem;
 }
 
-.gamePiece1 {
-  border-radius: 10px;
+.diceContainer{
+  width: 20%;
+  display: flex;
+}
+
+.dice{
+  width: 100%;
 }
